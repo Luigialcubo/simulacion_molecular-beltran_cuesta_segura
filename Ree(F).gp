@@ -1,7 +1,8 @@
 N = 4
 b = 1.0
 kT = 1.0
-L(x) = 1.0/tanh(x) - 1.0/x
+ke = 100.0
+L(x) = 1.0/tanh(x) - 1.0/x + ke*x^2
 set xlabel "F"
 set ylabel "<Ree_x>"
 set title "N = 4, k_e = 1000, k_BT = 1"

@@ -407,7 +407,7 @@ void objetivo3(Particle3D *polymer,double t_final, double h, double eta,const ch
 		r_G2 = radio_de_giro2(polymer, r_CM, N);
 
 		// Guardar solo cuando toque
-		if (npasos % 20 == 0 && npasos < 6000) {
+		if (npasos % 20 == 0) {
 			fprintf(g, "%f %f %f %f %f\n", t, T_promedio, Ep_promedio, r_G2, r_ee2);
 			fprintf(f_xyz, "%d\n",N);
 			fprintf(f_xyz, "Tiempo t = %f\n",t);

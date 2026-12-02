@@ -135,12 +135,12 @@ int main(void) {
 	}
 
 	crear_rg2media();
-	/*
+	
 	Particle3D polymer[N_MAX];
 	int N_f = 4;
 	sprintf(filename, "resultados/fuerza_N%d_eta%.1f.dat", N_f, eta);
 	simular_polimero_fuerza(polymer, N_f, 60000.0, h, eta, filename);
-	*/
+	
 
 	return 0;
 }
