@@ -332,7 +332,7 @@ double radio_ee2(Particle3D *polymer, int N){
 
 
 void objetivo3(Particle3D *polymer,double t_final, double h, double eta,const char* file, int N, const char* file_xyz){
-	// 1. Inicialización de variables
+	// Inicialización de variables
 	double t = 0.0;
 	double sum_T = 0.0;
 	double sum_Ep = 0.0;
@@ -407,7 +407,7 @@ void objetivo3(Particle3D *polymer,double t_final, double h, double eta,const ch
 		r_G2 = radio_de_giro2(polymer, r_CM, N);
 
 		// Guardar solo cuando toque
-		if (npasos % 20 == 0) {
+		if (npasos % 100 == 0 && t >= 20000.0 && t < 20100.0) {
 			fprintf(g, "%f %f %f %f %f\n", t, T_promedio, Ep_promedio, r_G2, r_ee2);
 			fprintf(f_xyz, "%d\n",N);
 			fprintf(f_xyz, "Tiempo t = %f\n",t);
@@ -504,8 +504,8 @@ void crear_rg2media(void){
 
 void simular_polimero_fuerza(Particle3D* polymer, int N, double t_final, double h, double eta, const char* file) {
 	//array de valores de x = F*b/kBT (el de 17 valores) y su número
-	double x[] = { 0.0, 0.1, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0, 8.0, 10.0, 15.0, 20.0 };
-	int n_fuerzas = 17;
+	double x[] = { 0.0, 0.1, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 10.0, 12.5, 15.0, 17.5, 20.0 };
+	int n_fuerzas = 20;
 
 	//abrir el archivo de salida y comprobar que se ha abierto
 	FILE* fout = fopen(file, "w");

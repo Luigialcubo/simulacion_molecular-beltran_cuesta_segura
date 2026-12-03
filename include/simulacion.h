@@ -6,7 +6,7 @@
 
 //Parametros fijos
 #define MASS 1.0
-#define K_SPRING 100
+#define K_SPRING 1000
 #define KB_T 1.0
 #define PI 3.141592653589793238
 #define B_LEN 1.0 
@@ -19,7 +19,6 @@ typedef struct {
     double x; // Posición
     double p; // Momento (p = m*v)
 } Particle1D;
-
 //Estado de una partícula en tres dimensiones
 typedef struct {
     double r[3]; // (Vector posición  r[0]-->r.x, r[1]-->r.y, r[2]-->r.z)

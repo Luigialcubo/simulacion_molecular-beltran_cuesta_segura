@@ -98,6 +98,7 @@ int main(void) {
 	double t_final=60000;
 	int N[]= {4, 8, 16, 32, 64};
 	double eta=0.1;
+	
 	for (int i = 0;i<5;i++) { //Un primer bucle para ir en todos los valores de N
 		const int Nact=N[i];
 		Particle3D polymer[N_MAX];
@@ -135,12 +136,12 @@ int main(void) {
 	}
 
 	crear_rg2media();
-	
-	Particle3D polymer[N_MAX];
+
+	/*Particle3D polymer[N_MAX];
 	int N_f = 4;
 	sprintf(filename, "resultados/fuerza_N%d_eta%.1f.dat", N_f, eta);
 	simular_polimero_fuerza(polymer, N_f, 60000.0, h, eta, filename);
-	
+	*/
 
 	return 0;
 }
